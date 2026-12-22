@@ -31,6 +31,8 @@ If they gave a link and it won't load, ask them to paste the text. Pull out the 
 
 Create `applications/<year-month>-<company>-<role>/` and save the ad in it as `ad.md`. Ads often disappear once they close, and they'll want it before an interview. If a folder for the same job exists, carry on in that one.
 
+Add the job to the table in `applications/README.md`, creating it if needed: company, role, closing date, date sent and status. Use these statuses: Researching, Todo, Applied, Screening, Interview, Offer, Accepted, Rejected, Withdrawn, No reply. Start at Todo, or Researching if they haven't decided to apply. Change a status only when they tell you something has happened.
+
 ## 2. Company research
 
 Search the web if you can, and save `research.md`. Cover what the company does and how it makes money, its size and ownership, the product or team they'd join, news from the last year, and what the role usually pays there, with where that figure came from. Link every source, and mark anything uncertain. Keep it to about a page.

@@ -1,6 +1,6 @@
 ---
 name: career-library
-description: Interview someone about their career and save the answers as a library of plain Markdown files (roles, projects, results, confirmed facts) that resumes, cover letters and interview prep can draw on. Use when someone wants to start or add to a career library, record their work history, brag document or past projects, work out what experience they have for a job they'd like, or save what came up in an application or interview. Not for writing the resume or cover letter itself.
+description: Interview someone about their career and save the answers as a library of plain Markdown files (roles, projects, results, confirmed facts) that resumes, cover letters and interview prep can draw on. Use when someone wants to start or add to a career library, record their work history, brag document or past projects, work out what experience they have for a job they'd like, or save what came up in an application or interview. Also use for regular upkeep, such as "let's do a resume check-in", "update my career library", "I finished a project" or "what should I add since last time". Not for writing the resume or cover letter itself.
 ---
 
 # Career library
@@ -33,10 +33,10 @@ career-library/
   confirmed.md       corrections and figures they've checked; wins over everything else
   open-questions.md  what to ask or look up next
   preferences.md     how they like applications written (job-application skill)
-  applications/      one folder per application (job-application skill)
+  applications/      one folder per application, and a README.md listing how far each one got (job-application skill)
 ```
 
-The last two belong to the job-application skill. Leave them alone if they exist, and don't create them.
+The last two belong to the job-application skill. Leave them alone if they exist, and don't create them. The one exception is the list in `applications/README.md`, which you can bring up to date during a regular update.
 
 If you can't write files where you're running, give them the files to download at the end of each session, and ask them to bring the files back next time.
 
@@ -105,15 +105,34 @@ Mark what's left as a **Gap**, and be straight about it. Don't stretch a story t
 
 ## 5. Finish the session
 
-- Update `README.md` and `open-questions.md`.
+- Update `README.md` and `open-questions.md`, and put today's date in `README.md` as the last update.
 - Tell them, in a few lines: what was added, the strongest new story, the gaps for the roles they'd like, and the best thing to do next time.
 - Ask them to read what you saved and correct it. Put corrections in `confirmed.md` with the date, and fix the original file too.
 
-## Adding to it later
+## Adding one thing
 
 Come back after an application, a review of a resume or letter, an interview, or a finished project. Ask what came up that wasn't in the library: a fact they had to add, a figure they corrected, a question they struggled to answer, a story that went down well. Save each one where it belongs, and update an existing entry instead of adding a second that disagrees with it. A new job ad goes through steps 2 and 4.
 
 If they have the job-application skill, it reads this folder to draft their resume and cover letter. For any other tool, suggest telling it to read this folder first, with `confirmed.md` winning any disagreement.
+
+## Regular update
+
+For when they ask for a resume check-in, a library update or similar. Suggest one about once a month while they're applying, and every few months when they're not. Keep it to 10 or 15 minutes.
+
+1. **Read the whole library first**, and note the date of the last update in `README.md`. Don't ask about anything it already answers.
+2. **Ask what's new at work since then:** projects finished or started, new responsibilities, results that have come in, praise or feedback worth keeping. Get the story for anything substantial, as in step 3, while they still remember the details and can look up the numbers.
+3. **Ask what happened to each open application** in `applications/README.md`, if there is one: no reply, an interview, an offer, a rejection. Save anything they learned from it.
+4. **Go through what needs attention**, a few items at a time:
+   - open questions they might be able to answer now
+   - facts that disagree with each other, or with `confirmed.md`
+   - anything written as current that may have finished, or marked as coming soon
+   - target roles they've lost interest in, and new ones to add (step 2)
+5. **Show them the changes before saving:** what you'll add, correct and remove. Never remove or merge anything without a yes. Old work that seems minor may still suit a future job, so suggest keeping it.
+6. **Save, and put today's date in `README.md`** as the last update.
+
+Finish by telling them what's new that would be worth adding to their resume or LinkedIn profile. If they want the resume itself changed, the job-application skill can do that for a particular job. Without it, suggest the wording and let them edit their own file.
+
+If there's nothing new, say the library is up to date and stop.
 
 ## Privacy
 

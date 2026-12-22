@@ -2,7 +2,7 @@
 
 Two skills for applying for jobs with Claude. They’re general versions of the setup I use for my own applications. These versions are new and haven’t had much use yet, so check what they save and write.
 
-- **career-library** interviews you about your work and saves the answers as text files: your roles, projects, results and the figures you’ve checked.
+- **career-library** interviews you about your work and saves the answers as text files: your roles, projects, results and the figures you’ve checked. It also helps you keep the library up to date.
 - **job-application** uses that library to draft company research, interview prep, a resume and a cover letter for a job ad. It stops for you to read the drafts before it makes the final files, and it never sends anything.
 
 Do the library first. The drafts can only use what’s in it and what you tell Claude along the way. You don’t have to finish it before you apply for something. Each application will show you what’s missing, and the skill saves what you add for next time.
@@ -30,6 +30,12 @@ flowchart TD
 3. **Review the drafts.** Claude stops here until you approve the wording. Most of your time should go into this step.
 4. **Apply.** You send the application yourself.
 5. **Save what came up.** Anything you added or corrected goes back into the library for the next application. Do the same after an interview.
+
+## Keeping your library up to date
+
+Each application adds to the library, but work you’ve done since the last one is easy to forget. Say “let’s do a resume check-in” or “update my career library”, about once a month while you’re applying and every few months when you’re not.
+
+Claude asks what’s new at work and what happened to your open applications. Then it goes through unanswered questions, facts that disagree and anything out of date. It shows you the changes before it saves them.
 
 ## How I keep track of applications
 
@@ -64,7 +70,7 @@ Each ticket has the closing date as its due date, and labels for the type of rol
 
 The board also looks after passwords. Some of the work on [my site](https://www.joncoates.com.au) is locked, so each application gets its own password. Moving a ticket to a later stage keeps its password working for longer, and closing the ticket switches it off.
 
-**The skills in this repo don’t need Linear and won’t set up a board for you.** They save each application in its own folder inside your library. If you’d like a board as well, you can copy these columns into Linear, Trello or a spreadsheet.
+**The skills in this repo don’t need Linear and won’t set up a board for you.** They save each application in its own folder inside your library, and keep a simple list of how far each one got. If you’d like a board as well, you can copy these columns into Linear, Trello or a spreadsheet.
 
 ## Install in Claude Code
 
