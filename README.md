@@ -33,3 +33,7 @@ The app may not keep your files between conversations. Download your library at 
 - **Keep your library private.** It will hold details about your past employers. Don’t put it in a public repo or a shared drive, and leave out anything confidential.
 - **Read everything before you send it.** Cut any line you couldn’t explain in an interview.
 - **Reread what you sent before each interview,** especially if you have a few applications on the go.
+
+## Licence
+
+[MIT](LICENSE). You can use, change and share these skills, as long as you keep the copyright notice.

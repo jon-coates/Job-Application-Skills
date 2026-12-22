@@ -2,5 +2,9 @@
   "name": "job-skills",
   "version": "0.1.0",
   "description": "Build a library of your own work, then use it to draft job applications you can back up.",
-  "author": { "name": "Jon Coates", "url": "https://www.joncoates.com.au" }
+  "author": {
+    "name": "Jon Coates",
+    "url": "https://www.joncoates.com.au"
+  },
+  "license": "MIT"
 }
