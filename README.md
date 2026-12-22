@@ -7,6 +7,63 @@ Two skills for applying for jobs with Claude. They’re general versions of the 
 
 Do the library first. The drafts can only use what’s in it and what you tell Claude along the way. You don’t have to finish it before you apply for something. Each application will show you what’s missing, and the skill saves what you add for next time.
 
+## How an application works
+
+```mermaid
+flowchart TD
+    library[("Your career library")] --> drafts
+    ad["You paste in a job ad"] --> research["Claude researches<br/>the company"]
+    research --> prep["Claude writes your prep<br/>and asks about any gaps"]
+    prep --> drafts["Claude drafts your resume<br/>and cover letter"]
+    drafts --> review{"You read both.<br/>Happy with the wording?"}
+    review -->|"Not yet: comment or edit"| changes["Claude changes only<br/>what you asked for"]
+    changes --> review
+    review -->|Yes| final["Claude makes the final files"]
+    final --> send["You check them and apply"]
+    send --> interview["If you get an interview,<br/>reread what you sent"]
+    review -.->|"New facts and corrections"| library
+    interview -.->|"Hard questions"| library
+```
+
+1. **Paste in the ad.** Claude saves a copy, because ads often disappear once they close.
+2. **Fill the gaps.** Claude compares the ad with your library and asks about anything it can’t find. If you don’t have the experience, the prep says so and suggests an honest way to talk about it.
+3. **Review the drafts.** Claude stops here until you approve the wording. Most of your time should go into this step.
+4. **Apply.** You send the application yourself.
+5. **Save what came up.** Anything you added or corrected goes back into the library for the next application. Do the same after an interview.
+
+## How I keep track of applications
+
+I use a board in [Linear](https://linear.app), with one ticket per job. My own version of the skill creates the ticket and saves its four documents there: company research, interview prep, cover letter and resume changes. I review the drafts by highlighting a passage and leaving a comment, and Claude replies once it has made the change.
+
+```mermaid
+flowchart LR
+    researching["Researching"] --> todo["Todo"]
+    todo --> applied["Applied"]
+    applied --> screening["Screening"]
+    applied --> interview["Interview"]
+    screening --> interview
+    interview --> offer["Offer"]
+    offer --> accepted["Accepted"]
+    applied -.-> closed["Rejected, Withdrawn or<br/>No reply after 30 days"]
+    screening -.-> closed
+    interview -.-> closed
+```
+
+| Status | What it means |
+|---|---|
+| Researching | I’m considering it but haven’t decided to apply |
+| Todo | I’m going to apply, and the drafts are being written or reviewed |
+| Applied | I’ve sent it |
+| Screening | A first call, usually before the formal interviews |
+| Interview | Any interview round or take-home task |
+| Offer | They’ve made an offer |
+| Accepted | I’ve said yes |
+| Rejected, Withdrawn or No reply after 30 days | It’s closed |
+
+Each ticket has the closing date as its due date, and labels for the type of role and whether it’s remote, hybrid or onsite. Claude creates the ticket, and I move it along the board myself.
+
+**The skills in this repo don’t need Linear and won’t set up a board for you.** They save each application in its own folder inside your library. If you’d like a board as well, you can copy these columns into Linear, Trello or a spreadsheet.
+
 ## Install in Claude Code
 
 ```bash
