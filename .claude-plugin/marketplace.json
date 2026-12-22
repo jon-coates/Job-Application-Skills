@@ -1,0 +1,12 @@
+{
+  "name": "jon-coates-skills",
+  "owner": { "name": "Jon Coates" },
+  "description": "Skills for applying for jobs, by Jon Coates.",
+  "plugins": [
+    {
+      "name": "job-skills",
+      "source": "./plugins/job-skills",
+      "description": "Build a library of your own work, then use it to draft job applications you can back up."
+    }
+  ]
+}
