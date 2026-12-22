@@ -62,6 +62,8 @@ flowchart LR
 
 Each ticket has the closing date as its due date, and labels for the type of role and whether it’s remote, hybrid or onsite. Claude creates the ticket, and I move it along the board myself.
 
+The board also looks after passwords. Some of the work on [my site](https://www.joncoates.com.au) is locked, so each application gets its own password. Moving a ticket to a later stage keeps its password working for longer, and closing the ticket switches it off.
+
 **The skills in this repo don’t need Linear and won’t set up a board for you.** They save each application in its own folder inside your library. If you’d like a board as well, you can copy these columns into Linear, Trello or a spreadsheet.
 
 ## Install in Claude Code
